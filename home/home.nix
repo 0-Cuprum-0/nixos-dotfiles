@@ -96,7 +96,6 @@
           #	quicker-nvim
           render-markdown-nvim
 
-          undotree
           #	scope-nvim
           #	#snacks-nvim
 
@@ -117,8 +116,8 @@
             config = toLuaFile ./programs/nvim/lua/plugins/nvim-java.lua;
           }
 	  {
-	  plugin = undotree;
-	  config = toLuaFile ./programs/nvim/lua/plugins/undotree.lua;
+	  plugin =undotree;
+	  config = toLuaFile ./programs/nvim/lua/plugins/undotree.vim;
 	  }
 
           nvim-autopairs

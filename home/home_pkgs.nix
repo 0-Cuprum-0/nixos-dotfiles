@@ -74,11 +74,12 @@
 #	pkgs.virtualbox
 	pkgs.openconnect
 	pkgs.krita
-	pkgs.android-studio
 #	pkgs.visualvm
 	pkgs.netbeans
 	pkgs.python313Packages.numpy
 	pkgs.python313Packages.pandas
+	pkgs.anki
+	pkgs.androidStudioPackages.canary
 	   	
 ];      
 

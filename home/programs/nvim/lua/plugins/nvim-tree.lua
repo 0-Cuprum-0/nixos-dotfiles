@@ -10,6 +10,9 @@
       view = {
         width = 50,
       },
+      filters = {
+	      dotfiles = true,
+      },
       git = {
    	 enable = true,
    	 ignore = false,

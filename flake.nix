@@ -7,9 +7,9 @@
     # Or, if you follow Nixkgs release 26.05:
     # aagl.url = "github:ezKEa/aagl-gtk-on-nix/release-26.05";
 	  aagl.inputs.nixpkgs.follows = "nixpkgs"; # Name of nixpkgs input you want to use
-		nixpkgs.url = "nixpkgs/nixos-25.11";
+		nixpkgs.url = "nixpkgs/nixos-26.05";
 		home-manager = {
-			url = "github:nix-community/home-manager/release-25.11";
+			url = "github:nix-community/home-manager/release-26.05";
 			inputs.nixpkgs.follows = "nixpkgs";
 		
 };		

@@ -293,6 +293,8 @@ networking.firewall = {
 
 
 };
+
+nix.optimise.automatic = true;
 	
 
 virtualisation.virtualbox.host.enable = true;

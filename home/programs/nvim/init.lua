@@ -38,5 +38,6 @@ require("plugins.lualine")
 require("plugins.project")
 require("plugins.iron-nvim")
 --require("nvim-lspconfig")
-
-require("plugins.undotree")
+-- there are 2 versions of undotree. one in vim one in lua, the one in nixpkg is a vim one
+--
+--require("plugins.undotree")
