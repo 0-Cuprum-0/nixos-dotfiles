@@ -35,16 +35,16 @@
 	pkgs.fzf
 	pkgs.xournalpp
 	pkgs.postman
-	pkgs.pywalfox-native
+	#pkgs.pywalfox-native
 	pkgs.teams-for-linux
-	pkgs.heroic
+	#pkgs.heroic
 	pkgs.asusctl
 	pkgs.telegram-desktop
 	pkgs.baobab
 	pkgs.google-chrome
 	pkgs.rsync
-	pkgs.freecad
-	pkgs.kicad
+	#pkgs.freecad
+	#pkgs.kicad
 	pkgs.obsidian
 	pkgs.rpi-imager
 	pkgs.remmina
@@ -79,7 +79,7 @@
 	pkgs.python313Packages.numpy
 	pkgs.python313Packages.pandas
 	pkgs.anki
-	pkgs.androidStudioPackages.canary
+	pkgs.androidStudioPackages.stable
 	   	
 ];      
 

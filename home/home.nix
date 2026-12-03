@@ -187,5 +187,5 @@
   # boot.kernelPackages = pkgs.linuxPackages; # Example for LTS`
   programs.lutris.enable = true;
   #home.file.".config/nvim".source = ./programs/nvim;
-  home.file.".config/polybar/config.ini".source = ../dotfiles/polybar/config.ini;
+#  home.file.".config/polybar/config.ini".source = ../dotfiles/polybar/config.ini;
 }
