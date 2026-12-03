@@ -1,5 +1,5 @@
 
-{pkgs, ...}: 
+{pkgs,pkgs-unstable, ...}: 
 {
   home.packages = [
     	pkgs.polybar
@@ -79,7 +79,7 @@
 	pkgs.python313Packages.numpy
 	pkgs.python313Packages.pandas
 	pkgs.anki
-	pkgs.androidStudioPackages.stable
+	pkgs-unstable.android-studio
 	   	
 ];      
 

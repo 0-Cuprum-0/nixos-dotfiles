@@ -51,7 +51,7 @@ environment.variables = {
  hardware.keyboard.qmk.enable = true;
 
 
-
+nixpkgs.config.android_sdk.accept_license = true;
   xdg.portal = {
 	enable = true;
 	#xdgOpenPortal = true;
