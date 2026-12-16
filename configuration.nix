@@ -68,7 +68,7 @@ nixpkgs.config.android_sdk.accept_license = true;
 
   #SERVICES  
   services.xserver = { 
-  	enable = true;
+  	enable = false;
 	libinput = {
       		enable = true;
       		touchpad = {
@@ -127,6 +127,8 @@ nix.settings.experimental-features = [ "nix-command" "flakes" ];
 	discord
 	dos2unix
 	networkmanager
+	wayland
+	wayland-protocols
 	(python313.withPackages (python-pkgs: [
 	    python-pkgs.gtfs-realtime-bindings
 	    python-pkgs.requests
@@ -167,6 +169,14 @@ services.asusd.enable = true;
 services.gvfs.enable = true;
 services.udisks2.enable = true;
 
+services.displayManager.ly = {
+ enable = true;
+  settings = {
+    save = true;
+    load = true;
+
+  };
+};
 
 services.udev = {
 extraRules = ''
@@ -182,8 +192,8 @@ extraRules = ''
   ]; # packages
 
 }; # udev
-services.xserver.displayManager.lightdm.enable = true;
-services.xserver.windowManager.bspwm.enable = true;
+#services.xserver.displayManager.lightdm.enable = true;
+#services.xserver.windowManager.bspwm.enable = true;
 programs.dconf.enable = true;
 programs.slock.enable = true;
 services.avahi.enable = true;

@@ -92,7 +92,7 @@
             config = toLuaFile ./programs/nvim/lua/plugins/vimtex.lua;
           }
           project-nvim
-          oil-nvim
+          #oil-nvim
           #	quicker-nvim
           render-markdown-nvim
 
@@ -139,13 +139,13 @@
 
     };
 
+  #dwl.enable = true;
   };
   xdg.configFile."nvim" = {
     source = ./programs/nvim;
     recursive = true;
   };
-
-  xsession.enable = true;
+#  xsession.enable = true;
   services.polybar.config = ./dotfiles/polybar/config.ini;
   gtk = {
     enable = true;
