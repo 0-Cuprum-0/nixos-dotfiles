@@ -140,6 +140,7 @@ nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
 	  vial# QMK program	
 
+
   ];
 
 programs.nix-ld = {
@@ -168,7 +169,10 @@ programs.steam = {
 services.asusd.enable = true;
 services.gvfs.enable = true;
 services.udisks2.enable = true;
-
+programs.dwl = {
+ enable = true;
+ package = (pkgs.dwl.override { configH = ./dotfiles/dwl/config.h ;});
+};
 services.displayManager.ly = {
  enable = true;
   settings = {

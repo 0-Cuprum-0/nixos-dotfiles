@@ -81,10 +81,11 @@
 	pkgs.anki
 	pkgs-unstable.android-studio
 	pkgs.symlinks
-	(pkgs.dwl.override { configH = ../dotfiles/dwl/config.h ;})
 #	pkgs.ly
 	pkgs.wmenu
-	   	
+	pkgs.wireplumber	   	
+	pkgs.pavucontrol
+	pkgs.pamixer
 ];      
 
 }
