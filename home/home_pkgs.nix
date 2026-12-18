@@ -86,6 +86,7 @@
 	pkgs.wireplumber	   	
 	pkgs.pavucontrol
 	pkgs.pamixer
+	pkgs.wev
 ];      
 
 }

@@ -171,7 +171,17 @@ services.gvfs.enable = true;
 services.udisks2.enable = true;
 programs.dwl = {
  enable = true;
- package = (pkgs.dwl.override { configH = ./dotfiles/dwl/config.h ;});
+ package = (pkgs.dwl.override { configH = ./dotfiles/dwl/config.h ;}).overrideAttrs (oldAttrs: {
+  buildInputs =
+    oldAttrs.buildInputs or []
+    ++ [
+      pkgs.libdrm
+      pkgs.fcft
+    ];
+  patches = oldAttrs.patches or [] ++ [
+    ./bar-0.7.patch
+  ];
+});
 };
 services.displayManager.ly = {
  enable = true;
